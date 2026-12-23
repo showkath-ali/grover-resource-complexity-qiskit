@@ -1,0 +1,86 @@
+{
+  "success": [
+    {
+      "n": 4,
+      "search_space": 16,
+      "iterations": 3,
+      "target": "1111",
+      "success_probability": 0.9606,
+      "shots": 10000
+    },
+    {
+      "n": 6,
+      "search_space": 64,
+      "iterations": 6,
+      "target": "111111",
+      "success_probability": 0.9969,
+      "shots": 10000
+    },
+    {
+      "n": 8,
+      "search_space": 256,
+      "iterations": 13,
+      "target": "11111111",
+      "success_probability": 0.9857,
+      "shots": 10000
+    },
+    {
+      "n": 10,
+      "search_space": 1024,
+      "iterations": 25,
+      "target": "1111111111",
+      "success_probability": 0.9998,
+      "shots": 10000
+    }
+  ],
+  "resources": [
+    {
+      "n": 4,
+      "search_space": 16,
+      "iterations": 3,
+      "depth": 158,
+      "gate_count": 185,
+      "gate_operations": {
+        "cx": 84,
+        "measure": 4,
+        "u": 97
+      }
+    },
+    {
+      "n": 6,
+      "search_space": 64,
+      "iterations": 6,
+      "depth": 1172,
+      "gate_count": 2141,
+      "gate_operations": {
+        "cx": 960,
+        "measure": 6,
+        "u": 1175
+      }
+    },
+    {
+      "n": 8,
+      "search_space": 256,
+      "iterations": 13,
+      "depth": 3993,
+      "gate_count": 9414,
+      "gate_operations": {
+        "cx": 4368,
+        "measure": 8,
+        "u": 5038
+      }
+    },
+    {
+      "n": 10,
+      "search_space": 1024,
+      "iterations": 25,
+      "depth": 10501,
+      "gate_count": 30518,
+      "gate_operations": {
+        "cx": 14400,
+        "measure": 10,
+        "u": 16108
+      }
+    }
+  ]
+}
